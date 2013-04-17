@@ -1,0 +1,237 @@
+# Changelog
+
+*v2.0.2*
+
+ * Licence change
+ * Fixing minor bugs
+ * Minor gui updates
+ 
+*v2.0*
+
+-- New stuff
+ * added History capability to the Text and Hex views
+ * Added "Replace with" functionality
+ * Added 'direction' detection capabilities to python 2.7 & 3 plugins
+ * Added gzip Python 3 example
+ * Added bz2 Python 2.7 example
+ * Added Ctrl+C shortcut in the Hex view for escaped hex copy
+ * Added Ctrl+Shift+C shortcut in the Hex view for hex copy
+ * Added Alt+C shortcut in the Hex view for C-style array copy
+ * Added log file for all Qt messages (QT >= 5 only)
+-- Bug fixes
+ * Fixed the PATH issue were conflicting dlls (mostly python ones) could be loaded
+ * Fixed the QT5 plugin mess
+ * Fixed small visual bug in the Split transformation
+ * Fixed small bug in the hexView key pressed management
+ * Fixed python plugins when dealing with bytearray object containing null bytes
+-- Misc.
+ * Gentoo package update
+ * Renamed "replace as" context menu with "load" (makes more sense)
+
+*v1.9.1*
+
+ * Fixed NTLMSSP save capability
+ * Minor compilation fix
+
+*v1.9*
+
+-- New
+ * New Gui layout
+ * Changed Windows default style to WindowsVista (hopefully the MS Windows GUI will be a bit less ugly)
+ * Added System Icon tray with Import actions (personalizable by user)
+ * Added possibility to download resource from url from icon tray
+ * Added possibility to send between tabs or to new tab
+ * Added marking ability in hexview
+ * Added Quick View capabilities
+ * Added the possibility to register a user configured chain as a Transformation
+ * Added Python 3 plugin
+ * Added NTLMSSP parser
+-- Fixes
+ * Modified stats reports (gui)
+ * Prevent resizing columns and rows in hex view
+ * Fixed memory leaks in Python plugins and other errors mgmt issues
+ * Check for ByteArray return type for pythonplugin27, instead of silently ignoring the result (Also applies to pythonplugin3)
+ * Fixed small bugs (dowloadmanager, hexview text label)
+ * Fixed minor bug Bytes to Integer
+ * Fixed gui freeze when too big text input (hopefully)
+-- Misc
+ * Improved Cisco 7 transformation: better algo, and now able to encode as well
+ * Improved some comments in the Example
+ * Moving BaseX back to baseplugins (getting rid of the Number plugin)
+ * Simplified the gui plugin management window
+ * New Composed Transform
+ * Added debug capabilities
+ * Internal modifications
+-- API changed
+ * changed TransformAbstract : confGui() is not virtual anymore, instead use requestGui(), same effect without the pain of managing duplicates and better memory management
+
+*v1.8*
+
+-- API modifications (breaking the previous)
+ * New configuration interface for TransformAbstract
+ * Removed all dependencies from the QT xml module (deprecated in QT5)
+ * Modified TransformFactoryPluginInterface::getGui()
+ * New Interface declaration for plugins (to handle the new QT5 format)
+ * New Callback object, used for plugins to interact with the higher  layer
+
+-- New
+ * Added "Bytes to Integer" transformation
+ * Added "Int to Timestamp (Epoch)" transformation
+ * Added "Int64 to Timestamp (Microsoft)" transformation
+ * Added Python 2.7 plugin (python 3 should come soon)
+ * Added "Insert New Bytes" in the hex "Insert" context menu
+ * Added "Auto check for updates" functionality
+ * Added gentoo ebuild
+ * Added Gui plugin interface configuration
+ * Now build fine with QT5 (and still works with QT4)
+ * Added Burp plugin (Intruder processor)
+
+-- Fixes & improvements
+ * Removed trailing space in Binary when using blocksize > 0
+ * Improved Binary decoding (now ignoring invalid characters)
+ * Char Encoding UI improvement (quick selection)
+ * Fixed multiple bugs in the Cisco 7 decoder
+ * Minor improvement hex view bytes calculations
+ * Compilation fixes (QT5, Windows)
+ * Small visual improvement in Mass Processing
+ * Small Xor gui improvement (larger key input field)
+ * Internal modifications
+
+*v1.7*
+
+-- New stuff
+ * Added zlib transformation
+ * Added client python lib
+ * Added "Keep selected only" context menu action in the gui
+ * Added pluginVersion() to the plugin interface (recompile any plugins)
+
+-- Fixes
+ * Fixed base64 decoding in the Mass processing servers
+ * Licence modification
+ * Added some comments in ExamplePlugin
+ * Minor modifications
+
+
+*V1.6.1*
+
+ * Minor bug fix in regards with bytes selection in the Hex editor
+
+*V1.6*
+
+-- New stuff
+ * Added Tcp and Named Pipe server capabilities to Mass Processing
+ * Added Hieroglyphy transformations for JavaScript obfuscation
+ * Added a Clean input button for each Transformation view in the gui
+ * Base64 & Url Encode transform is now able to check for errors
+ * Added Select All in Context Menu
+ * Added help() function in TransformAbstract so that each transform object can produce its own help text
+ * Added credits() functions in TransformAbstract to give back credit were it is due
+ * Shortcuts have been added in the Hex editors (`Del` and `Ctrl-a`)
+
+-- Fixes
+ * Fixed a minor display bug in the Xor Transformation
+ * Fixed "Copy As" behaviour in the Text View
+ * Fixed a small bug in the Delete Selected bytes context menu function
+ * Internal modifications
+
+*V1.5*                                                                                                                                                                                                           
+                                                                                                                                                                                                               
+ * Added substitution crypto transformation (also known as permutations). Yes some softwares are still using this as "end-to-end" cryptography.                                                                                                                                          
+ * Added signed short to char decoder                                                                                                                                                                          
+                                                                                                                                                                                               
+ * Added "Replace as" in context menu to restore previous "Paste as" behaviour                                                                                                                                 
+ * Fixed/improved the XMLQuery plugin (for example queries such as "/nmaprun/host/ports/port" now work properly on nmap scans, in addition to "/nmaprun/host/ports/port/@portid/string()" queries)                                                                                                                                                    
+ * Fixed regression:  "Copy as .." context menu      
+
+*v1.4*
+
+ * Added FIX protocol parser (FIX4.4)
+ * Added Cisco secret 7 decryption (because I can)
+ * Added an IPv4 translator between number and string representation of an IP
+ * Added netwask calculator for IPv4 and IPv6
+ * Added XmlQuery (XPATH) transformation
+
+ * Mass processing improvements
+ * Added "on-screen" output in Mass processing
+ * Added manual input for Mass processing
+ * New Hexadecimal View (Far better performance)
+ * Changed the Font of the text views to Monospace (more regular).
+ * Added "save to file" in the context menu
+ * Added delete cell(s) in the context menu for the hexadecimal view
+ * Added hard limit on Type names length (too avoid breaking the gui)
+ * Pip3line is now searching for plugins in $HOME/.pip3line (all platforms)
+ * Added new comments in the Example plugin
+ * Fixed Drag&Drop on Windows
+ * Multiple minor bug fixes
+ * Internal Cleaning
+
+
+*v1.3*
+
+ * Added Drag & Drop capabilities on the transformations widget input (text & files)
+ * Slight modifications of TransformAbstract (mostly cleaning, and to prevent bad subclassing)
+ * Added Paste from Hex, Paste from UTF-8, Paste from escaped hex, Paste from C-Style array, Paste from Hex amd Copy as CSV Hex in the context menu
+ * Added C-Style array , and CSV Hex to the Hexadecimal transformation (char)
+ * Improved the Analyse Gui, which now also try to guess the Hash function used, from the length
+ * Cleaned the plugin interface TransformFactoryPluginInterface
+ * Added comments in ExamplePlugin
+ * Minor internal redesign
+
+
+*v1.2.1*
+
+Minor upgrade:
+ * Fixed the command line tool (which was just broken in every way)
+ * Fixed the mass processing function in the gui
+ * Now centre the analysis window upon first call
+
+*v1.2*
+
+New:
+ * Added a plugin infrastructure
+ * Added the Number plugin which makes binary/octal/hexadecimal number conversion easier to use
+ * New API for transformabstract (last?)
+ * OpenSSL hashes are now integrated directly in the list of transformations, thanks to the plugin infrastructure.
+
+Fixes and re-factoring:
+ * Minor gui/command line fixes and improvement
+ * Fixed the analysis results for the frequency calculation
+ * Qt built-in hashes are now disabled when openssl is detected during compilation
+ * If the OpenSSL library is not detected, the OpenSSL plugin compilation is skipped
+ * Internal re-factoring and moving around
+
+*v1.1*
+
+New transformations:
+ * Base64 & Url Encode transform for the lazy
+ * Oracle Concatenated string (also fixed the algorithm)
+ * MySql Concatenated string
+ * MySql Concatenated string (v2)
+ * Postgres Concatenated string
+ * MSSql Concatenated string
+ * Javascript Concatenated string
+
+Tranformations fixes and improvements:
+ * RegExp: Added line by line functionality
+ * SqlInjection: Removed it and created 4 new transforms for easier use
+ * Base64: Rephrased some error messages, fixed an small error when reporting an incorrect character
+ * Base32: Rephrased some error messages
+ * Openssl Hashes: Fixed a cleaning bug that would prevent to reuse this transformation after a reset
+ * Char Encoding: Fixed the Char Encoder, which was wrongly encoding from ASCII instead of UTF-8, leading to invalid results when dealing with multi-bytes Unicode characters
+
+Cmdline
+ * New command line tool to use with the save states from the gui
+
+Gui
+ * Added Copy as C-style array in the right click context menu
+ * Added a help dialog to use regular expressions
+ * Added the possibility to remove transformation individually from the chain
+
+Misc fixes
+ * Fixed minor GUI bugs & done some internal re-factoring
+ * Added application version in the code
+ * Fixed small issue with the reset functionality that would lock the text input in some cases
+ * Minor gui improvement
+ * Fixing error message managment when using the mass processing tool
+ * Added versioning possibility to TransformAbstract (to be used with the future plugin system)
+ * The building process is now using cmake instead of qmake.
