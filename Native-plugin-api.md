@@ -1,6 +1,7 @@
 #Coding your own plugins
 
 ## Why would you do want to do that?
+
 If you want to implement your own hash for instance, or a special decoder type, or just a cool parser.
 
 ## Prequisites

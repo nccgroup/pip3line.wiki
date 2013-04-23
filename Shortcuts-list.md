@@ -1,30 +1,30 @@
 # Shortcuts
 
-# Generic shortcuts
+## Generic shortcuts
 
-## ctrl-z 
+### ctrl-z 
 History backward
 
-## ctrl-shift-z
+### ctrl-shift-z
 History forward
 
-# Hexadecimal view
+## Hexadecimal view
 
-##ctrl-c 
+### ctrl-c 
 Copy a hexadecimal representation of the selection in the escaped hexadecimal format: \\41\\42
 
-##ctrl-shift-c 
+### ctrl-shift-c 
 Copy a hexadecimal representation of the selection in the classic hexadecimal format: 4142
 
-##alt-c 
+### alt-c 
 Copy a hexadecimal representation of the selection as a C-style array: { 0x41, 0x42 }
 
-## ctrl-a
+### ctrl-a
 Select all
 
-## del
+### del
 Delete selection
 
-# Text view
+## Text view
 
 Most classic text editor shortcuts are applicable here.

@@ -1,4 +1,4 @@
-# Python 2.7 & 3 plugin
+# Python 2.7 & 3 plugins
 
 **warning: The two Python plugins need respectively Python 2.7 and Python 3.x binaries to be installed, if the plugin cannot found them, it will fail to load.**
 

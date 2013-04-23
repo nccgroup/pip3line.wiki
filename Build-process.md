@@ -1,13 +1,14 @@
 # Build process
 
-Required :
+## Requirements
+
  * A working Qt4 >= 4.8  or QT5 dev environment (need to specify WITH_QT5=ON in cmake arguments for this last one)
  * A working cmake environment
  * OpenSSL development libraries and headers (optional)
  * Python 2.7 or 3 (or both) dev environment (optional) 
 
 
-This project is based on the Qt library which is multi-platform, so the building process should roughly be the same once you have a working Qt dev environment.
+This project is based on the Qt library which is multi-platform, so the building process should roughly be the same once you have a working dev environment.
 
 You also need cmake for an easier build.
 See http://www.cmake.org/
