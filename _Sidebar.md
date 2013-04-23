@@ -1,4 +1,4 @@
-# Pip3line
+## Quick links
 
 [Changelog](https://github.com/nccgroup/pip3line/wiki/Changelog)
 
