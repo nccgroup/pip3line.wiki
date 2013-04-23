@@ -4,7 +4,7 @@ Required :
  * A working Qt4 >= 4.8  or QT5 dev environment (need to specify WITH_QT5=ON in cmake arguments for this last one)
  * A working cmake environment
  * OpenSSL development libraries and headers (optional)
- * Python 2.7 environment (optional) 
+ * Python 2.7 or 3 (or both) dev environment (optional) 
 
 
 This project is based on the Qt library which is multi-platform, so the building process should roughly be the same once you have a working Qt dev environment.
@@ -90,7 +90,7 @@ A list of supported generators is given with:
 
 On windows you need to copy the relevant dll into the program/system folder, otherwise you end up with some missing libraries errors.
 
-## External libraries (i.e. OpenSSL and Python 2.7 & 3.x)
+### External libraries (i.e. OpenSSL and Python 2.7 & 3.x)
 CMake should be able to detect where are installed the OpenSSL and Python 2.7 & 3.x development files.
 However it still seems to have some difficulty at linking time, so I had to hard-code the path for the Windows libraries in the OpenSSL and Python 2.7 & 3 plugins' CMakeLists.txt files.
 
