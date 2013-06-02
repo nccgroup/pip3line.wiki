@@ -1,3 +1,32 @@
+*v2.1*
+-- New
+ * Added Hexadecimal mixed
+ * Distorm3 disassembler plugin (x86 & x64)
+ * bytes to float transformation
+-- Breaking things (sorry)
+ * New configuration format for:
+        * Base32
+        * Base64
+        * Base64 & UrlEncode
+        * padding
+        * split
+        * urlencode
+   If these transformations are used, they need to be regenerated (import/export mostly)
+ * The Python function pip3line_is_two_ways() as been replace by the attribute Pip3line_is_two_ways
+ * The two Python examples have been updated accordingly
+-- Fixes & Improvements
+ * Major code cleaning
+ * The SHA hash family is now using the built-in QT5 functions
+ * Limiting processing block size (mostly for servers) at x4000000 (~60MB)
+ * the Example plugin is now integrate into the cmake build
+ * Added an "ALL" compilation option
+ * The Python plugins can now be compile at the same time
+ * Now insert the current git commit in the About window
+ * Merged the code of the Python modules into one
+ * Added date to QT5 logs
+ * Improved number to char transformation
+ * Fixed multiple bugs
+
 *v2.0.2*
 
  * Licence change
