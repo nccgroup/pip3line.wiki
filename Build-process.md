@@ -13,20 +13,21 @@ This project is based on the Qt library which is multi-platform, so the building
 You also need cmake for an easier build.
 See http://www.cmake.org/
 
+## Generic compilation options
 
-## Optional plugins OpenSSL, Python27 Python3 and QT5
-The plugins OpenSSL, python27 and python3 needs to be explicitly declared in _cmake_ arguments.
+> -DALL=ON
 
-> shell$ cmake ../ -DWITH_OPENSSL=ON -DWITH_PYTHON27=ON -DWITH_PYTHON3=ON
+Configure and compile everything.
+In this configuration non-basic modules can be deactivated individually by setting them to OFF
 
-The same applies for if you are using QT5
+> -DBASIC=ON
 
-> shell$ cmake ../ -DWITH_OPENSSL=ON -DWITH_PYTHON27=ON -DWITH_PYTHON3=ON -DWITH_QT5=ON
+Configure and compile only the bare necessary parts, i.e. libtransform, the pip3line GUI, and the command line tool.
+Other modules can be activated individually.
 
-**Warning**
-On Windows platform the pythons plugins cannot be compiled at the same time due to a bug in cmake (the same seems to applied to Linux as well, but the compilation process somehow works fine on this platform)
+> -DWITH_QT5=ON
 
-And if you want to compile the python 3 plugin on a windows platform, there currently *must* be only a python 3.x x86 installation present (and no python 2.7.x x86)
+Configure and compile the binary for QT5.
 
 ## Linux build & Install
 
@@ -36,7 +37,7 @@ The Linux build and installation process is pretty much painless
 
 > shell$ cd build
 
-> shell$ cmake ../ (Or whatever is the path for the sources)
+> shell$ cmake [options] ../ (Or whatever is the path for the sources)
 
 > shell$ make
 
@@ -80,7 +81,7 @@ If you are using the Visual Studio 10 version, you need use nmake instead, and y
 > C:\path> cmake -G  "NMake Makefiles" ..\ [ + options]
 
 for example:
-> C:\path> cmake -G  "NMake Makefiles" ..\  -DWITH_OPENSSL=ON -DWITH_PYTHON3=ON -DWITH_QT5=ON
+> C:\path> cmake -G  "NMake Makefiles" ..\  -DALL=ON -DWITH_QT5=ON
 
 Then the compilation phase
 > C:\path> nmake
@@ -91,8 +92,35 @@ A list of supported generators is given with:
 
 On windows you need to copy the relevant dll into the program/system folder, otherwise you end up with some missing libraries errors.
 
-### External libraries (i.e. OpenSSL and Python 2.7 & 3.x)
-CMake should be able to detect where are installed the OpenSSL and Python 2.7 & 3.x development files.
-However it still seems to have some difficulty at linking time, so I had to hard-code the path for the Windows libraries in the OpenSSL and Python 2.7 & 3 plugins' CMakeLists.txt files.
 
-You may want to change that if you are not using the default installation paths for these components.
+## OpenSSL plugin
+
+> -DWITH_OPENSSL=ON
+
+Some defaults path for the libraries and headers have been harcoded in the cmake configuration file for easier use.
+
+Note: the OpenSSL plugin is less relevant with QT5, as built-in QT5 hashes replace most of the hashes offer by OpenSSL.
+
+## Python27 and Python3 plugins
+
+> shell$ cmake ../ -DWITH_PYTHON27=ON -DWITH_PYTHON3=ON
+
+The cmake configuration does not check for the presence of the different libraries files needed, as it  get confused when a dual installation  (Python 27 and Python 3) is present.
+
+Some defaults libraries path locations are configured as well.
+
+Download Python installation packages from:
+
+http://www.python.org/getit/
+
+## Distorm plugin
+
+> -DWITH_DISTORM=ON
+
+As with the other plugins, some defaults libraries path have been hard-coded, on the basis that the Distorm source tree is at the same level as the Pip3line directory.
+
+Distorm can be found on GoogleCode and it is recommended to use the latest svn version:
+
+svn checkout http://distorm.googlecode.com/svn/ distorm
+
+It is relatively easy to compile (compare to OpenSSL for instance), even on Windows platforms.
