@@ -109,9 +109,11 @@ The cmake configuration does not check for the presence of the different librari
 
 Some defaults libraries path locations are configured as well.
 
-Download Python installation packages from:
+For Windows download Python installation packages from:
 
 http://www.python.org/getit/
+
+Be careful that you cannot mix x86 and x64 executables and DLLs, therefore be sure to choose the right architecture (x86 is usually the right choice)
 
 ## Distorm plugin
 
