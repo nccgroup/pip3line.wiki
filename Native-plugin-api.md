@@ -32,3 +32,10 @@ The source is documented, and should not be too difficult to understand.
 
 ## Notes
 The gui/command line tool should do most of the hard work for you, as long as you are doing yours well (i.e. cleaning memory, sanitizing any user input ..) there should not be any issue.
+
+### QtCreator
+If you are using creator make sure to create a new C++ library project , and **not** a Qt Plugin project.
+i.e.
+``
+New File or Project->Libraries->C++ library
+``
