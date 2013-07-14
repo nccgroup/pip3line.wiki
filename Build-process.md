@@ -70,9 +70,9 @@ First On windows you need to precise a generator for CMake.
 
 If you are using the MinGW version of the QT5 binaries
 
-> shell$ cmake -G  "MinGW Makefiles" [path_to_sources_root + options]
+> C:\path> cmake -G  "MinGW Makefiles" [path_to_sources_root + options]
 
-> shell$ mingw32-make -j8
+> C:\path> mingw32-make -j8
 
 If you are using the Visual Studio 10 version, you need use nmake instead, and you have to run the script vsvars.bat located in the Visual Studio directory first.
 
