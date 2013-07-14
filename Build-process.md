@@ -83,6 +83,7 @@ For an x86 compilation with VS 2010:
 For an x64 compilation with VS 2012:
 
 > C:\path> "c:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\vcvarsall.bat" x64
+
 Then simply:
 > C:\path> cmake -G  "NMake Makefiles" ..\ [ + options]
 
