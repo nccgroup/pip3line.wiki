@@ -74,10 +74,12 @@ If you are using the MinGW version of the QT5 binaries
 
 > C:\path> mingw32-make -j8
 
-If you are using the Visual Studio 10 version, you need use nmake instead, and you have to run the script vsvars.bat located in the Visual Studio directory first.
-
-> C:\path> "c:\Program Files\Microsoft Visual Studio 10.0\VC\vcvarsall.bat" x86
-
+If you are using the Visual Studio 2010/2012 version, you need use nmake instead, and you have to run the script vsvars.bat located in the Visual Studio directory first.
+For an x86 compilation with VS 2010
+> C:\path> "c:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\vcvarsall.bat" x86
+For an x64 compilation with VS 2012
+> C:\path> "c:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\vcvarsall.bat" x64
+Then simply:
 > C:\path> cmake -G  "NMake Makefiles" ..\ [ + options]
 
 for example:
