@@ -60,3 +60,22 @@ def pip3line_transform(inputData):
         return ret
 
 ```
+
+You can also send parameters to the scripts via the gui setting tab:
+
+```
+Pip3line_params_names = ["param1", "param2"]
+
+# You need to implement a function with this exact name
+
+def pip3line_transform(inputData):
+        string = inputData.decode('utf-8')
+        string = string[::-1]
+
+        # if there was parameters defined in the gui, here they are as a unicode string dict
+        print(str(Pip3line_params))
+
+        # just remember to convert it back to a bytearray
+        return bytearray(string, 'utf-8')
+
+```
