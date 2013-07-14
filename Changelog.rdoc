@@ -1,3 +1,36 @@
+*v2.3*
+
+-- New stuff
+  * Implemented search functionality
+  * Implemented goto functionality
+  * Implemented "Select from size" hexview context menu allowing one to select
+    the next block based on the size value of the selected bytes
+  * Implemented "Goto from selected offset " hexview context menu
+  * Implemented parameters passing for script plugins(see extras/ dir for example)
+  * Implemented direction key management in the hexview
+  * Implemented UNIX signals management (SIGKILL)
+  * Implemented file load at start (cmd line option)
+  * Added timestamp to log entries for clarity
+  * Added possibility to select encoding in text view
+  * Added offset values in hexview
+  * Added different Xor bloc algorithms
+
+-- Improvements
+  * Improved the hex editor
+  * Improved the text view
+  * Fixed and improved the NTLMSSP parser
+  * Fixed bugs in the Scripts plugin management
+  * Fixed Server default separator persistent save
+  * Fixed rigth click selection behaviour on hexview
+  * Fixed hexadecimal column size on  OSX systems
+  * Fixed small bug in tab renaming
+  * Fixed file drop in text view
+  * Fixed initialization in Serverabstract
+  * Fixed Zlib compression level validity check
+  * Fixed BaseX value validity check
+  * Internal refactoring & cleaning
+  * Other minor fixes and improvements
+
 *v2.1*
 
 -- New
