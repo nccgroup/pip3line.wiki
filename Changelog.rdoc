@@ -4,12 +4,12 @@
   * Implemented search functionality
   * Implemented goto functionality
   * Implemented "Select from size" hexview context menu allowing one to select
-    the next block based on the size value of the selected bytes
+    the next block based on the size value of the selected bytes (D.MacDonald)
   * Implemented "Goto from selected offset " hexview context menu
   * Implemented parameters passing for script plugins
     (see extras/ dir for example)
   * Implemented direction key management in the hexview
-  * Implemented UNIX signals management (SIGKILL)
+  * Implemented UNIX signals management (SIGTERM)
   * Implemented file load at start (cmd line option)
   * Added timestamp to log entries for clarity
   * Added possibility to select encoding in text view
