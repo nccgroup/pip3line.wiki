@@ -106,7 +106,7 @@ On windows you need to copy the relevant dll into the program/system folder, oth
 
 Some defaults path for the libraries and headers have been harcoded in the cmake configuration file for easier use.
 
-Note: the OpenSSL plugin is less relevant with QT5, as built-in QT5 hashes replace most of the hashes offer by OpenSSL.
+Note: the OpenSSL plugin is less relevant with QT5, as built-in QT5 hashes replace most of the hashes offered by OpenSSL.
 
 ## Python27 and Python3 plugins
 
