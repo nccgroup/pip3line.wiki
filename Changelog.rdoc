@@ -32,6 +32,10 @@
   * Internal refactoring & cleaning
   * Other minor fixes and improvements
 
+*v2.2*
+
+Hidden version
+
 *v2.1*
 
 -- New
