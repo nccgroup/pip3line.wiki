@@ -1,3 +1,14 @@
+*v2.3.2*
+
+ * Fixed selection bug in the text view
+
+*v2.3.1*
+
+ * Added basic comparison feature
+ * Added git branch info in About window
+ * Fixed bug in Marking feature
+ * Fixed bug in Context menu goto offset & select from size
+
 *v2.3*
 
 -- New stuff
