@@ -22,7 +22,12 @@ In this configuration non-basic modules can be deactivated individually by setti
 
 > -DBASIC=ON
 
-Configure and compile only the bare necessary parts, i.e. libtransform, the pip3line GUI, and the command line tool.
+Configure and compile only the bare necessary parts:
+* libtransform
+* The Pip3line GUI
+* The command line tool
+* The default transformation plugin
+
 Other modules can be activated individually.
 
 > -DWITH_QT5=ON
