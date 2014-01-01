@@ -23,7 +23,7 @@ All messages will appears in the logs panel though.
 ## Memory management
 You should not delete any TransformAbstract objects yourself, this should done automatically. 
 
-The same applies to the GUI configuration objects, Qt guarantee that these will be cleaned automatically whenever the parent GUI object is deleted.
+The same applies to the GUI configuration objects (QWidget), Qt guarantee that these will be cleaned automatically whenever the parent GUI object is deleted.
 
 ## Example
 The source code repository contains a ready-to-build example, located in defaultplugins/examplePlugin.
