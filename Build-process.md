@@ -28,6 +28,7 @@ Other modules can be activated individually.
 > -DWITH_QT5=ON
 
 Configure and compile the binary for QT5.
+Currently only Windows platform uses QT5, most Linux distributions are still using QT4.
 
 ## Linux build & Install
 
@@ -99,12 +100,13 @@ A list of supported generators is given with:
 
 On windows you need to copy the relevant dll into the program/system folder, otherwise you end up with some missing libraries errors.
 
+Beware: whenever developing on Windows platforms do not to mix debug and release binaries (for example the debug version of the gui using the release version of libtransform), this will lead to random memory corruptions and crashes.
 
 ## OpenSSL plugin
 
 > -DWITH_OPENSSL=ON
 
-Some defaults path for the libraries and headers have been harcoded in the cmake configuration file for easier use.
+Some defaults path for the libraries and headers have been hardcoded in the cmake configuration file for easier use.
 
 Note: the OpenSSL plugin is less relevant with QT5, as built-in QT5 hashes replace most of the hashes offered by OpenSSL.
 
@@ -112,7 +114,7 @@ Note: the OpenSSL plugin is less relevant with QT5, as built-in QT5 hashes repla
 
 > shell$ cmake ../ -DWITH_PYTHON27=ON -DWITH_PYTHON3=ON
 
-The cmake configuration does not check for the presence of the different libraries files needed, as it  get confused when a dual installation  (Python 27 and Python 3) is present.
+The cmake configuration does not check for the presence of the different libraries files needed, as it  get confused when there is a dual installation  (Python 2.7 and Python 3.x).
 
 Some defaults libraries path locations are configured as well.
 
