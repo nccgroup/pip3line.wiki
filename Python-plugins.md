@@ -72,7 +72,8 @@ def pip3line_transform(inputData):
         string = inputData.decode('utf-8')
         string = string[::-1]
 
-        # if there was parameters defined in the gui, here they are as a unicode string dict
+        # if there was parameters defined in the gui,
+        # they are accessible as a unicode string dictionary
         print(str(Pip3line_params))
 
         # just remember to convert it back to a bytearray
