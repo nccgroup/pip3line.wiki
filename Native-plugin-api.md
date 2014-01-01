@@ -12,7 +12,7 @@ If you want to implement your own hash for instance, or a special decoder type, 
 ## Base principles
 The plugin itself is a factory for TransformAbstract objects.
 
-The programme loading the plugin will use the root class (the one the one that implement the _TransformFactoryPluginInterface_ interface) to retrieve instances of transformations objects.
+The programme loading the plugin will use the root class (the one the one that implement the _TransformFactoryPluginInterface_ interface) to retrieve instances of Transform objects.
 
 To send error messages to the GUI just use the signals _error(message,source)_ and _warning(message,sources)_ or the _Pip3lineCallback_ object (logError/logWarning/logStatus)
 
