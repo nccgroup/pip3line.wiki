@@ -100,7 +100,7 @@ A list of supported generators is given with:
 
 On windows you need to copy the relevant dll into the program/system folder, otherwise you end up with some missing libraries errors.
 
-Beware: whenever developing on Windows platforms do not to mix debug and release binaries (for example the debug version of the gui using the release version of libtransform), this will lead to random memory corruptions and crashes.
+**Beware**: whenever developing on Windows platforms do not to mix debug and release binaries (for example the debug version of the gui using the release version of libtransform), this will lead to random memory corruptions and crashes.
 
 ## OpenSSL plugin
 
