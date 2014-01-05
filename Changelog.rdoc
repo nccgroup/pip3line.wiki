@@ -1,3 +1,58 @@
+*v2.4*
+
+-- New
+  * Added HMAC calculation transform
+  * Added basic hexadecimal editor
+  * Added Copy current offset to context menu
+  * Added Windows batch binary packager
+  * Added large file viewer (uint64 limit in size)
+  * Added Byte rotation algorithm transform
+  * Added Clear previous markings options when comparing
+  * Added tooltip info in comparison markings
+  * Added "0x" format to goto offset
+  * Burp plugin: Added ability to "send to Pip3line"
+  * Distorm: added possibility to hide the offset
+  * Distorm: improved output options
+  * Improved search functionality
+  * Improved comparison functionalities
+  * Implemented fast file search
+  * Python: Implemented script reload functionnality
+  * libtransform: Added utility function cloneTransform
+
+-- Fixes
+  * Fixed minor stuff in massprocessing
+  * Fixed QTcpServer incomingConnection proto for Qt5
+  * Fixed update config bug for massprocessing
+  * Fixed gui lock when updating server conf live
+  * Fixed markings on View functionalities
+  * Python: Fixed the PyObject increment issue (crash)
+  * Python: Implemented safe threading (crash)
+  * Fixed marking tooltips
+  * Fixed small display bug when loading file from separate window
+  * Fixed Linux signal handling
+  * Apply readonly to history functionalities
+  * Implemented readonly capabilities in generic tab
+
+-- Misc
+  * ModuleManagement now clears any faulty persistent module at start
+  * TextView: Successives encoding/decoding errors are only reported once
+  * Moving Python 3 plugin to Python 3.3
+  * New version check mechanism
+  * Distorm: Changed default distorm lib path
+  * Updated CMake version
+  * Modified implemetation of markings
+  * Moved Transform filter to Settings
+  * Improved stats in the mass processing tool
+  * Improved gui for XOR and regular expression
+  * Improved Split transform
+  * Refactored some code
+  * New history implementation
+  * Windows version now use the "Fusion" style by default
+
+*v2.3.3*
+
+  * version bump
+
 *v2.3.2*
 
  * Fixed selection bug in the text view
