@@ -138,6 +138,6 @@ As with the other plugins, some defaults libraries path have been hard-coded, on
 
 Distorm can be found on GoogleCode and it is recommended to use the latest svn version:
 
-svn checkout http://distorm.googlecode.com/svn/ distorm
+svn checkout http://distorm.googlecode.com/svn/trunk distorm
 
 It is relatively easy to compile (compare to OpenSSL for instance), even on Windows platforms.
