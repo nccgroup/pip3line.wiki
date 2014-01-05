@@ -6,6 +6,4 @@
 
 [Native plugins](https://github.com/nccgroup/pip3line/wiki/Native-plugin-api)
 
-[Python plugins](https://github.com/nccgroup/pip3line/wiki/Python-plugins)
-
 [Shortcuts](https://github.com/nccgroup/pip3line/wiki/Shortcuts-list)
