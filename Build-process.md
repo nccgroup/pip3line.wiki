@@ -73,7 +73,9 @@ There is also an uninstall _make_ command available
 ## Windows specific
 First brace yourself, the build process on a Windows platform can be quite tricky.
 
-On windows you need to precise a generator for CMake.
+Use the preconfigured Qt command lines shortcuts to start with a proper pre-configured environment.
+
+Additionally on windows you need to specify a generator for CMake.
 
 If you are using the MinGW version of the QT5 binaries
 
@@ -91,20 +93,28 @@ For an x64 compilation with VS 2012:
 
 > C:\path> "c:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\vcvarsall.bat" x64
 
+For an x64 compilation with VS 2013:
+
+> C:\path> "c:\Program Files (x86)\Microsoft Visual Studio 13.0\VC\vcvarsall.bat" x64
+
+For an x86 compilation with VS 2013:
+
+> C:\path> "c:\Program Files (x86)\Microsoft Visual Studio 13.0\VC\vcvarsall.bat" x86
+
 Then simply:
 > C:\path> cmake -G  "NMake Makefiles" ..\ [ + options]
 
 for example:
 > C:\path> cmake -G  "NMake Makefiles" ..\  -DALL=ON -DWITH_QT5=ON
 
-Then the compilation phase
+Following with the compilation phase
 > C:\path> nmake
 
 A list of supported generators is given with:
 
 > shell$ cmake -h
 
-On windows you need to copy the relevant dll into the program/system folder, otherwise you end up with some missing libraries errors.
+On windows you need to copy the relevant dll into the program/system folder, otherwise you end up with some missing libraries errors. There is an old-school DOS script file win_package.bat that might help you (but probably not ..)
 
 **Beware**: whenever developing on Windows platforms do not to mix debug and release binaries (for example the debug version of the gui using the release version of libtransform), this will lead to random memory corruptions and crashes.
 
@@ -119,7 +129,7 @@ There should only be a few platform specific lines of code, that I hope I have f
 
 > -DWITH_OPENSSL=ON
 
-Some defaults path for the libraries and headers have been hardcoded in the cmake configuration file for easier use.
+Defaults path for the libraries and headers have been hardcoded in the cmake configuration file for easier use. (i.e. C:\OpenSSL-Win32 and C:\OpenSSL-Win64)
 
 Note: the OpenSSL plugin is less relevant with QT5, as built-in QT5 hashes replace most of the hashes offered by OpenSSL.
 
@@ -129,13 +139,14 @@ Note: the OpenSSL plugin is less relevant with QT5, as built-in QT5 hashes repla
 
 The cmake configuration does not check for the presence of the different libraries files needed, as it  get confused when there is a dual installation  (Python 2.7 and Python 3.x).
 
-Some defaults libraries path locations are configured as well.
+Defaults libraries path locations are hardcoded to make things easier for the default installation environment (i.e. C:\Python27\ and C:\Python34\).
 
 For Windows download Python installation packages from:
 
 https://www.python.org/downloads/
 
-Be careful that you cannot mix x86 and x64 executables and DLLs, therefore be sure to choose the right architecture.
+Be aware that you cannot mix x86 and x64 executables and DLLs, therefore be sure to choose the right architecture.
+Unfortunately the page is not clear on what version you are downloading. If you are not sure, you are probably downloading the x86 version, as the x64 version is clearly indicate in the name.
 
 ## Distorm plugin
 
