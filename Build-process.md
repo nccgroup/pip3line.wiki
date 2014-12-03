@@ -133,15 +133,15 @@ Some defaults libraries path locations are configured as well.
 
 For Windows download Python installation packages from:
 
-http://www.python.org/getit/
+https://www.python.org/downloads/
 
-Be careful that you cannot mix x86 and x64 executables and DLLs, therefore be sure to choose the right architecture (x86 is usually the right choice)
+Be careful that you cannot mix x86 and x64 executables and DLLs, therefore be sure to choose the right architecture.
 
 ## Distorm plugin
 
 > -DWITH_DISTORM=ON
 
-As with the other plugins, some defaults libraries path have been hard-coded, on the basis that the Distorm source tree is at the same level as the Pip3line directory.
+As with the other plugins, some defaults libraries path have been hard-coded, on the basis that the Distorm source tree is at the same level as the Pip3line source directory.
 
 Distorm can be found on GoogleCode and it is recommended to use the latest svn version:
 
