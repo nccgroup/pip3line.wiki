@@ -71,9 +71,9 @@ There is also an uninstall _make_ command available
 > shell$ sudo make uninstall
 
 ## Windows specific
-First brace yourself, as the build process on a Windows platform can be quite tricky, as the libraries compilation obey very specific rules.
+First brace yourself, the build process on a Windows platform can be quite tricky.
 
-First On windows you need to precise a generator for CMake.
+On windows you need to precise a generator for CMake.
 
 If you are using the MinGW version of the QT5 binaries
 
