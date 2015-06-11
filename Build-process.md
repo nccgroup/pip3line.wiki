@@ -95,11 +95,11 @@ For an x64 compilation with VS 2012:
 
 For an x64 compilation with VS 2013:
 
-> C:\path> "c:\Program Files (x86)\Microsoft Visual Studio 13.0\VC\vcvarsall.bat" x64
+> C:\path> "c:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\vcvarsall.bat" x64
 
 For an x86 compilation with VS 2013:
 
-> C:\path> "c:\Program Files (x86)\Microsoft Visual Studio 13.0\VC\vcvarsall.bat" x86
+> C:\path> "c:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\vcvarsall.bat" x86
 
 Then simply:
 > C:\path> cmake -G  "NMake Makefiles" ..\ [ + options]
