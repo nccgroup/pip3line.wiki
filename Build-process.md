@@ -114,8 +114,6 @@ On windows you need to copy the relevant dll into the program/system folder, oth
 
 Unfortunately I only have a sporadic access to Apple hardware, so I can't test it regularly, and they may be some compilation issues.
 Most of them should be around missing headers (Windows and Linux systems are kind of more flexible with headers definitions, if not lenient)
-
-There should only be a few platform specific lines of code, that I hope I have fixed (again not tested it recently)
  
 ## OpenSSL plugin
 
