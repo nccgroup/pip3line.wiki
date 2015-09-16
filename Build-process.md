@@ -151,3 +151,5 @@ Distorm can be found on GoogleCode and it is recommended to use the latest svn v
 svn checkout http://distorm.googlecode.com/svn/trunk distorm
 
 It is relatively easy to compile (compare to OpenSSL for instance), even on Windows platforms.
+
+Have a look into the make directory.
