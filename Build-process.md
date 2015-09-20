@@ -131,6 +131,14 @@ The cmake configuration does not check for the presence of the different librari
 
 Defaults libraries path locations are hardcoded to make things easier for the default installation environment (i.e. C:\Python27\ and C:\Python34\).
 
+One can specify the path by adding the following options for cmake:
+
+Python 3 plugin
+> -DPYTHON3_INCLUDE_DIRS=[PATH] -DPYTHON3_LIBRARIES=[PATH]
+
+Python 2.7 plugin
+> -DPYTHON27_INCLUDE_DIRS=[PATH] -DPYTHON27_LIBRARIES=[PATH]
+
 For Windows download Python installation packages from:
 
 https://www.python.org/downloads/
