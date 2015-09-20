@@ -152,10 +152,10 @@ Unfortunately the official Python page is not clear on what version you are down
 
 As with the other plugins, some defaults libraries path have been hard-coded, on the basis that the Distorm source tree is at the same level as the Pip3line source directory.
 
-Distorm can be found on GoogleCode and it is recommended to use the latest svn version:
+Distorm can be found on GitHub and it is recommended to use the latest git version:
 
-svn checkout http://distorm.googlecode.com/svn/trunk distorm
+git clone https://github.com/gdabah/distorm.git
 
 It is relatively easy to compile (compare to OpenSSL for instance), even on Windows platforms.
 
-Have a look into the make directory.
+=> Have a look into the make directory.
