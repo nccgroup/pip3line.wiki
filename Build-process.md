@@ -144,7 +144,7 @@ For Windows download Python installation packages from:
 https://www.python.org/downloads/
 
 Be aware that you cannot mix x86 and x64 executables and DLLs, therefore be sure to choose the right architecture.
-Unfortunately the official Python page is not clear on what version you are downloading (32bits). If you are not sure, you are probably downloading the x86 version, as the x64 version is clearly indicate in the name.
+Unfortunately the official Python page is not clear on what version you are downloading (32bits). If you are not sure, you are probably downloading the x86 version, as the x64 version is clearly indicate in the name (amd64).
 
 ## Distorm plugin
 
