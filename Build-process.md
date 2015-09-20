@@ -156,6 +156,4 @@ Distorm can be found on GitHub and it is recommended to use the latest git versi
 
 git clone https://github.com/gdabah/distorm.git
 
-It is relatively easy to compile (compare to OpenSSL for instance), even on Windows platforms.
-
-=> Have a look into the make directory.
+It is relatively easy to compile (compare to OpenSSL for instance), even on Windows platforms. => Have a look into the make directory.
